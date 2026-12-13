@@ -96,7 +96,7 @@ export default function UpcomingCirclesSection() {
   return (
     <section style={{ background: '#F9F9F9' }}>
       <div className="max-w-5xl mx-auto px-4 py-10 md:py-16">
-        <span className="text-xs font-bold uppercase tracking-[0.2em] mb-2 block" style={{ color: '#D95D1A' }}>
+        <span className="text-xs font-bold uppercase tracking-[0.2em] mb-2 block" style={{ color: '#B84A10' }}>
           THIS WEEK
         </span>
         <h2 className="text-3xl md:text-4xl font-bold mb-8" style={{ color: '#1A1A1A', fontFamily: 'Georgia, serif' }}>
@@ -116,7 +116,7 @@ export default function UpcomingCirclesSection() {
 
               {/* Content */}
               <div className="p-5 flex flex-col h-full">
-                <span className="text-[10px] font-bold uppercase tracking-wide mb-1.5 block" style={{ color: '#C99738' }}>
+                <span className="text-[10px] font-bold uppercase tracking-wide mb-1.5 block" style={{ color: '#96660F' }}>
                   {event.tag}
                 </span>
                 <h2 className="font-bold mb-2 text-lg capitalize" style={{ color: '#1A1A1A' }}>{event.title}</h2>
@@ -139,7 +139,7 @@ export default function UpcomingCirclesSection() {
                 <Link
                 to="/events"
                 className="block text-center text-sm font-bold py-2.5 rounded-lg hover:opacity-90 transition-opacity text-white shadow-sm mt-auto"
-                style={{ background: '#D95D1A' }}>
+                style={{ background: '#B84A10' }}>
                 
                   RSVP
                 </Link>

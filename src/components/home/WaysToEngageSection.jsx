@@ -4,7 +4,7 @@ const CARDS = [
 {
   key: 'give',
   title: 'Give.',
-  color: '#D35E35',
+  color: '#B84A10',
   bgTint: 'rgba(211,94,53,0.08)',
   icon: "https://media.base44.com/images/public/6a2feeb0292b105992c98be7/30732f2b4_BlackandWhiteCorporatePitchPresentation.png",
   description: 'Share your time, skills & resources.',
@@ -26,7 +26,7 @@ const CARDS = [
 {
   key: 'belong',
   title: 'Belong.',
-  color: '#C99738',
+  color: '#96660F',
   bgTint: 'rgba(201,151,56,0.08)',
   icon: "https://media.base44.com/images/public/6a2feeb0292b105992c98be7/a6d867f57_Black_and_White_Corporate_Pitch_Presentation.png",
   description: 'Connect with others & grow together.',
@@ -40,10 +40,10 @@ export default function WaysToEngageSection({ children }) {
   return (
     <section className="max-w-5xl mx-auto px-4 py-8 md:py-16">
       <div className="text-center mb-6 md:mb-12">
-        <span className="font-bold uppercase tracking-[0.2em] block text-2xl md:text-3xl mb-2" style={{ color: '#D95D1A' }}>
+        <span className="font-bold uppercase tracking-[0.2em] block text-2xl md:text-3xl mb-2" style={{ color: '#B84A10' }}>
           WAYS TO ENGAGE
         </span>
-        <p className="text-sm md:text-base" style={{ color: '#888' }}>
+        <p className="text-sm md:text-base" style={{ color: '#6B7280' }}>
           Three paths. One community.
         </p>
       </div>

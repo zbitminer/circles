@@ -89,6 +89,11 @@ export default function AppShell() {
 
   return (
     <div className="min-h-screen bg-background flex flex-col">
+      <a
+        href="#main-content"
+        className="skip-link">
+        Skip to content
+      </a>
       {/* ═══ Top Nav ═══ */}
       <header className="fixed top-0 left-0 right-0 z-50 shadow-md" style={{ background: '#1A1A1A', borderBottom: '2px solid #D95D1A' }} ref={navRef}>
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
@@ -108,7 +113,7 @@ export default function AppShell() {
               key={label}
               to={path}
               className="px-3 py-2 rounded-lg text-sm font-medium transition-colors hover:text-white"
-              style={{ color: label === 'S.O.S.' ? '#E63946' : isActive(path) ? '#D95D1A' : '#aaa' }}>
+              style={{ color: label === 'S.O.S.' ? '#F87171' : isActive(path) ? '#D95D1A' : '#aaa' }}>
               
                 {label}
               </Link>
@@ -118,6 +123,7 @@ export default function AppShell() {
             <div key={label} className="relative">
                 <button
                 onClick={(e) => {e.stopPropagation();setOpenDropdown(openDropdown === label ? null : label);}}
+                aria-expanded={openDropdown === label}
                 className="flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-semibold transition-colors hover:text-white"
                 style={{ color: openDropdown === label ? '#D95D1A' : '#aaa' }}>
                 
@@ -134,7 +140,7 @@ export default function AppShell() {
                   className="block px-4 py-3 hover:bg-white/5 transition-colors">
                   
                         <p className="text-sm font-semibold" style={{ color: isActive(path) ? '#D95D1A' : '#ddd' }}>{itemLabel}</p>
-                        <p className="text-xs mt-0.5" style={{ color: '#777' }}>{desc}</p>
+                        <p className="text-xs mt-0.5" style={{ color: '#9CA3AF' }}>{desc}</p>
                       </Link>
                 )}
                   </div>
@@ -151,7 +157,7 @@ export default function AppShell() {
               <Link to="/login" className="inline-flex items-center gap-1 font-semibold text-sm px-3 py-2.5 rounded-lg transition-colors hover:text-white" style={{ color: '#aaa' }}>
                 <LogIn className="w-4 h-4" /> Login
               </Link>
-              <Link to="/register" className="inline-flex items-center gap-1 font-bold text-sm px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity" style={{ background: '#D95D1A', color: '#fff' }}>
+              <Link to="/register" className="inline-flex items-center gap-1 font-bold text-sm px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity" style={{ background: '#B84A10', color: '#fff' }}>
                 Register Now →
               </Link>
             </div> :
@@ -169,6 +175,8 @@ export default function AppShell() {
             }
             <button
               className="p-2 rounded-lg hover:bg-white/10 lg:hidden text-white"
+              aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={mobileOpen}
               onClick={() => setMobileOpen(!mobileOpen)}>
               
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -187,7 +195,7 @@ export default function AppShell() {
               to={path}
               onClick={() => setMobileOpen(false)}
               className="px-3 py-2 rounded-lg text-xs font-medium transition-colors hover:bg-white/10"
-              style={{ color: label === 'S.O.S.' ? '#E63946' : isActive(path) ? '#D95D1A' : '#aaa' }}>
+              style={{ color: label === 'S.O.S.' ? '#F87171' : isActive(path) ? '#D95D1A' : '#aaa' }}>
               
                   {label}
                 </Link>
@@ -200,6 +208,7 @@ export default function AppShell() {
             <div key={label}>
                   <button
                 onClick={() => toggleMobileSection(label)}
+                aria-expanded={!!mobileExpanded[label]}
                 className="w-full flex items-center justify-between px-4 py-3 text-sm font-semibold"
                 style={{ color: '#D95D1A' }}>
                 
@@ -231,7 +240,7 @@ export default function AppShell() {
                 <Link to="/login" onClick={() => setMobileOpen(false)} className="flex items-center justify-center gap-1.5 text-center py-3 rounded-xl font-semibold text-sm border" style={{ color: '#aaa', borderColor: '#444' }}>
                   <LogIn className="w-4 h-4" /> Login
                 </Link>
-                <Link to="/register" onClick={() => setMobileOpen(false)} className="block text-center py-3 rounded-xl font-bold text-sm" style={{ background: '#D95D1A', color: '#fff' }}>
+                <Link to="/register" onClick={() => setMobileOpen(false)} className="block text-center py-3 rounded-xl font-bold text-sm" style={{ background: '#B84A10', color: '#fff' }}>
                   Register Now →
                 </Link>
               </div>
@@ -254,7 +263,7 @@ export default function AppShell() {
 
       {!user && <RegisterBanner />}
 
-      <main className="flex-1">
+      <main id="main-content" tabIndex={-1} className="flex-1">
         <Outlet />
       </main>
 
@@ -273,6 +282,7 @@ export default function AppShell() {
           <div>
             <button
               onClick={() => setFooterLinksOpen(!footerLinksOpen)}
+              aria-expanded={footerLinksOpen}
               className="flex items-center justify-between w-full font-bold text-sm mb-3"
               style={{ color: '#D95D1A' }}>
               
@@ -298,18 +308,18 @@ export default function AppShell() {
             }
           </div>
           <div>
-            <h4 className="font-bold text-sm mb-3" style={{ color: '#D95D1A' }}>Contact</h4>
+            <h3 className="font-bold text-sm mb-3" style={{ color: '#D95D1A' }}>Contact</h3>
             <ul className="space-y-1.5 text-sm" style={{ color: '#999' }}>
               <li>🌐 <a href="https://www.circlesofgiving.org" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-white">circlesofgiving.org</a></li>
               <li>📧 <a href="mailto:support@circlesofgiving.com" className="transition-colors hover:text-white">support@circlesofgiving.com</a></li>
             </ul>
             <div className="mt-4 flex gap-3">
-              <a href="https://www.facebook.com/circlesofgiving" target="_blank" rel="noopener noreferrer" className="text-sm transition-colors hover:text-white" style={{ color: '#777' }}>Facebook</a>
-              <a href="https://www.instagram.com/circlesofgiving" target="_blank" rel="noopener noreferrer" className="text-sm transition-colors hover:text-white" style={{ color: '#777' }}>Instagram</a>
+              <a href="https://www.facebook.com/circlesofgiving" target="_blank" rel="noopener noreferrer" className="text-sm transition-colors hover:text-white" style={{ color: '#9CA3AF' }}>Facebook</a>
+              <a href="https://www.instagram.com/circlesofgiving" target="_blank" rel="noopener noreferrer" className="text-sm transition-colors hover:text-white" style={{ color: '#9CA3AF' }}>Instagram</a>
             </div>
           </div>
         </div>
-        <div className="border-t text-center py-4 text-xs space-y-2" style={{ borderColor: '#333', color: '#555' }}>
+        <div className="border-t text-center py-4 text-xs space-y-2" style={{ borderColor: '#333', color: '#9CA3AF' }}>
           <p>© {new Date().getFullYear()} Circles of Giving. All rights reserved.</p>
           <p className="space-x-3">
             <Link to="/privacy" className="transition-colors hover:text-white">Privacy Policy</Link>

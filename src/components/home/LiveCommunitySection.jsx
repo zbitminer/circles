@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
 
 const ACTIVITY_TYPES = [
-  { key: 'giving', label: 'GIVING', color: '#D95D1A', btnLabel: 'Offer', btnColor: '#D95D1A' },
-  { key: 'receiving', label: 'RECEIVING', color: '#D95D1A', btnLabel: 'Ask', btnColor: '#D95D1A' },
-  { key: 'joining', label: 'JOINING', color: '#D95D1A', btnLabel: 'Join', btnColor: '#D95D1A' },
+  { key: 'giving', label: 'GIVING', color: '#B84A10', btnLabel: 'Offer', btnColor: '#B84A10' },
+  { key: 'receiving', label: 'RECEIVING', color: '#B84A10', btnLabel: 'Ask', btnColor: '#B84A10' },
+  { key: 'joining', label: 'JOINING', color: '#B84A10', btnLabel: 'Join', btnColor: '#B84A10' },
 ];
 
 const FALLBACK_ACTIVITIES = [
@@ -50,7 +50,7 @@ export default function LiveCommunitySection() {
   return (
     <section className="bg-white">
       <div className="max-w-3xl mx-auto px-4 py-10 md:py-16 text-center">
-        <span className="text-xs font-bold uppercase tracking-[0.2em] mb-2 block" style={{ color: '#D95D1A' }}>
+        <span className="text-xs font-bold uppercase tracking-[0.2em] mb-2 block" style={{ color: '#B84A10' }}>
           LIVE COMMUNITY
         </span>
         <h2 className="text-3xl md:text-4xl font-bold italic mb-3" style={{ color: '#1A1A1A', fontFamily: 'Georgia, serif' }}>
@@ -61,7 +61,7 @@ export default function LiveCommunitySection() {
         </p>
 
         <div className="text-left">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] mb-4 block" style={{ color: '#C99738' }}>
+          <span className="text-xs font-bold uppercase tracking-[0.2em] mb-4 block" style={{ color: '#96660F' }}>
             HAPPENING NOW
           </span>
 
@@ -82,12 +82,12 @@ export default function LiveCommunitySection() {
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-0.5">
                       <span className="font-bold text-sm" style={{ color: '#1A1A1A' }}>{act.name}</span>
-                      <span className="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full" style={{ background: 'rgba(201,151,56,0.12)', color: '#C99738' }}>
+                      <span className="text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full" style={{ background: 'rgba(201,151,56,0.12)', color: '#96660F' }}>
                         {typeConfig.label}
                       </span>
                     </div>
                     <p className="text-sm truncate" style={{ color: '#555' }}>{act.desc}</p>
-                    <p className="text-xs mt-0.5" style={{ color: '#888' }}>{act.time} · {act.location}</p>
+                    <p className="text-xs mt-0.5" style={{ color: '#6B7280' }}>{act.time} · {act.location}</p>
                   </div>
 
                   {/* Action Button */}

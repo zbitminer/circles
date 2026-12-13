@@ -47,7 +47,7 @@ export default function Home() {
             <Link
               to="/register"
               className="inline-flex items-center gap-2 font-bold text-lg px-10 py-4 rounded-full hover:opacity-90 transition-all shadow-lg hover:shadow-xl"
-              style={{ background: '#D95D1A', color: '#fff' }}>
+              style={{ background: '#B84A10', color: '#fff' }}>
                 Join the Circle — Free <ArrowRight className="w-5 h-5" />
               </Link>
           </div> :
@@ -122,11 +122,11 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             {user ?
-            <Link to="/profile" className="inline-flex items-center gap-2 font-bold text-lg px-10 py-4 rounded-full hover:opacity-90 transition-opacity shadow-lg" style={{ background: '#E67E22', color: '#fff' }}>
+            <Link to="/profile" className="inline-flex items-center gap-2 font-bold text-lg px-10 py-4 rounded-full hover:opacity-90 transition-opacity shadow-lg" style={{ background: '#B84A10', color: '#fff' }}>
                 Create Your Profile <ArrowRight className="w-5 h-5" />
               </Link> :
 
-            <Link to="/register" className="inline-flex items-center gap-2 font-bold text-lg px-10 py-4 rounded-full hover:opacity-90 transition-opacity shadow-lg" style={{ background: '#E67E22', color: '#fff' }}>
+            <Link to="/register" className="inline-flex items-center gap-2 font-bold text-lg px-10 py-4 rounded-full hover:opacity-90 transition-opacity shadow-lg" style={{ background: '#B84A10', color: '#fff' }}>
                 Join Now <ArrowRight className="w-5 h-5" />
               </Link>
             }

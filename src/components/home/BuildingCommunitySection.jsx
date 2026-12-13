@@ -11,14 +11,14 @@ export default function BuildingCommunitySection() {
             className="w-full aspect-[16/7] object-cover" />
             
             <div className="p-6 md:p-10 flex-1 flex flex-col justify-center" style={{ background: '#fff' }}>
-              <span className="text-xs font-bold uppercase tracking-[0.2em] mb-2 block" style={{ color: '#D95D1A' }}>
+              <span className="text-xs font-bold uppercase tracking-[0.2em] mb-2 block" style={{ color: '#B84A10' }}>
                 <span className="line-through hidden" style={{ color: '#ccc' }}>THE FUTURE</span> · CONNECTION
               </span>
               <h2 className="font-bold text-2xl md:text-3xl mb-6 leading-tight" style={{ color: '#1A1A1A', fontFamily: 'Georgia, serif' }}>
                 BUILDING COMMUNITY THRU GIVING
               </h2>
               <div className="space-y-3">
-                <p className="text-lg font-bold uppercase tracking-wide" style={{ color: '#D35E35' }}>
+                <p className="text-lg font-bold uppercase tracking-wide" style={{ color: '#B84A10' }}>
                   I contribute what I have
                 </p>
                 <p className="text-lg font-bold uppercase tracking-wide" style={{ color: '#247D7D' }}>

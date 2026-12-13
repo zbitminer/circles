@@ -43,7 +43,7 @@ export default function VolunteerSpotlightSection() {
   return (
     <section className="bg-white">
       <div className="max-w-6xl mx-auto px-4 py-12 md:py-20">
-        <h2 className="text-center font-extrabold uppercase leading-none tracking-tight mb-10 md:mb-14 text-3xl md:text-3xl" style={{ color: '#C99738', fontFamily: "'Bebas Neue', system-ui, sans-serif", letterSpacing: '0.02em' }}>
+        <h2 className="text-center font-extrabold uppercase leading-none tracking-tight mb-10 md:mb-14 text-3xl md:text-3xl" style={{ color: '#96660F', fontFamily: "'Bebas Neue', system-ui, sans-serif", letterSpacing: '0.02em' }}>
           Real People. Real Impact.
         </h2>
 

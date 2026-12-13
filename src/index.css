@@ -103,4 +103,21 @@
   .brand-orange { background-color: hsl(var(--brand-orange)); }
   .brand-teal { background-color: hsl(var(--brand-teal)); }
   .brand-gold { background-color: hsl(var(--brand-gold)); }
+
+  /* Skip link: off-screen until keyboard focus */
+  .skip-link {
+    position: absolute;
+    left: 0.5rem;
+    top: -60px;
+    z-index: 100;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #000;
+  }
+  .skip-link:focus {
+    top: 0.5rem;
+  }
 }

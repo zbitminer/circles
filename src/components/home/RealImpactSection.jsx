@@ -32,7 +32,7 @@ export default function RealImpactSection() {
             
 
             <h2 className="max-w-xl text-3xl md:text-5xl font-extrabold leading-tight text-foreground text-balance">
-              A Hot Meal Is Also A <span className="text-brand-gold">Hello.</span>
+              A Hot Meal Is Also A <span className="text-[#4F46E5]">Hello.</span>
             </h2>
 
             <p className="mt-5 max-w-2xl text-base md:text-lg leading-8 text-muted-foreground">
@@ -42,15 +42,15 @@ export default function RealImpactSection() {
             <div className="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3">
               <div className="rounded-2xl border border-brand-gold/50 bg-brand-gold/10 p-4">
                 <p className="text-2xl font-extrabold text-brand-orange">Food</p>
-                <p className="mt-1 text-sm text-muted-foreground">Practical care</p>
+                <p className="mt-1 text-sm text-[#5A6270]">Practical care</p>
               </div>
               <div className="rounded-2xl border border-brand-teal/40 bg-brand-teal/10 p-4">
-                <p className="text-2xl font-extrabold text-brand-teal">Warmth</p>
-                <p className="mt-1 text-sm text-muted-foreground">Human presence</p>
+                <p className="text-2xl font-extrabold text-[#4F46E5]">Warmth</p>
+                <p className="mt-1 text-sm text-[#5A6270]">Human presence</p>
               </div>
               <div className="rounded-2xl border border-brand-gold/50 bg-brand-gold/10 p-4">
-                <p className="text-2xl font-extrabold text-brand-gold">Belonging</p>
-                <p className="mt-1 text-sm text-muted-foreground">Lasting circles</p>
+                <p className="text-2xl font-extrabold text-[#4F46E5]">Belonging</p>
+                <p className="mt-1 text-sm text-[#5A6270]">Lasting circles</p>
               </div>
             </div>
 
