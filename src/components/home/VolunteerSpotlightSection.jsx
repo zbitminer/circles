@@ -49,14 +49,19 @@ export default function VolunteerSpotlightSection() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
           {SPOTLIGHTS.map((s) =>
-          <a
+          <div
             key={s.name}
-            href={s.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group relative flex flex-col overflow-visible rounded-2xl transition-transform duration-200 hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D95D1A]"
+            className="group relative flex flex-col overflow-visible rounded-2xl transition-transform duration-200 hover:-translate-y-1"
             style={{ background: '#1A1A1A' }}>
             
+              {/* Full-card link to the story */}
+              <a
+                href={s.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Read ${s.name}'s story`}
+                className="absolute inset-0 z-10 rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D95D1A]" />
+
               {/* Gold bookmark corner tab */}
               <div
               className="absolute -top-1 left-6 h-14 w-8"
@@ -97,15 +102,14 @@ export default function VolunteerSpotlightSection() {
               <div className="mt-4 flex justify-end">
                 <Link
                 to="/directory"
-                onClick={(e) => e.stopPropagation()}
-                className="flex h-14 w-14 items-center justify-center transition-opacity duration-200 hover:opacity-90"
+                className="relative z-20 flex h-14 w-14 items-center justify-center transition-opacity duration-200 hover:opacity-90"
                 style={{ background: '#D95D1A' }}
                 aria-label="View member directory">
                 
                   <ArrowRight className="h-6 w-6 text-black" strokeWidth={3} />
                 </Link>
               </div>
-            </a>
+            </div>
           )}
         </div>
       </div>
